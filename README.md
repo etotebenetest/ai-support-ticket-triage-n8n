@@ -6,7 +6,7 @@ The workflow receives support tickets through a webhook, analyzes them with an L
 
 ## Workflow Overview
 
-![AI Support Ticket Triage n8n Workflow](assets/workflow-overview.png)
+![AI Support Ticket Triage n8n Workflow](assets/workflow-ai-overview.png)
 
 ## What this project does
 
