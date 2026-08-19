@@ -1,5 +1,12 @@
 # AI Support Ticket Triage with n8n
 
+![n8n](https://img.shields.io/badge/n8n-Automation-EA4B71?logo=n8n&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-LLM-F55036)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Integration-34A853?logo=googlesheets&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-Automation-EA4335?logo=gmail&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-Alerts-26A5E4?logo=telegram&logoColor=white)
+![AI Automation](https://img.shields.io/badge/AI-Automation-blueviolet)
+
 An AI-powered customer support automation workflow built in **n8n**.
 
 The workflow receives support tickets through a webhook, analyzes them with an LLM, returns structured classification data, routes tickets by priority, stores results in Google Sheets, sends automated email responses, and alerts a support manager in Telegram for high-priority cases.
