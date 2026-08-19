@@ -4,6 +4,10 @@ An AI-powered customer support automation workflow built in **n8n**.
 
 The workflow receives support tickets through a webhook, analyzes them with an LLM, returns structured classification data, routes tickets by priority, stores results in Google Sheets, sends automated email responses, and alerts a support manager in Telegram for high-priority cases.
 
+## Workflow Overview
+
+![AI Support Ticket Triage n8n Workflow](assets/workflow-overview.png)
+
 ## What this project does
 
 - Receives customer support tickets via **Webhook**
