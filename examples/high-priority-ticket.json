@@ -1,0 +1,7 @@
+{
+  "ticketId": "TCK-4001",
+  "name": "Anna",
+  "email": "anna@example.com",
+  "message": "My account was accessed by someone else and I cannot log in anymore. Please help immediately.",
+  "source": "website"
+}
